@@ -41,6 +41,10 @@
  nav ul li a:hover,nav ul li a:focus-visible{border-color:var(--red);outline:none;}
  .nav-button{padding:10px 20px;border-radius:var(--radius);text-decoration:none;font-size:.9rem;font-weight:600;transition:transform .15s ease,box-shadow .15s ease;}
  .nav-button:hover{transform:translateY(-2px);box-shadow:0 6px 0 #7c1a1e;}
+ .nav-actions{display:flex;align-items:center;gap:12px;}
+ .nav-button{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1;min-height:44px;color:#fff;}
+ .nav-button--red{background-color:#C1272D;}
+ .nav-button--navy{background-color:#0b2a4d;}
  .hero{background:radial-gradient(ellipse at 20% -10%,rgba(255,255,255,.05),transparent 55%),radial-gradient(ellipse at 90% 110%,rgba(255,255,255,.04),transparent 50%),var(--chalkboard);color:var(--chalk);padding:88px 32px 110px;position:relative;overflow:hidden;}
  .hero-inner{max-width:920px;margin:0 auto;text-align:center;position:relative;z-index:2;}
  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pencil);font-weight:600;margin-bottom:22px;}
