@@ -96,7 +96,7 @@
               </div>
               <div class="field">
                 <label for="aluno-ra">RA</label>
-                <input type="text" id="aluno-ra" name="ra" min="1" step="1" inputmode="numeric" placeholder="Ex.: 20240117" required>
+                <input type="text" id="aluno-ra" name="ra" inputmode="numeric" pattern="[0-9]{1,18}" maxlength="18" title="Use apenas números (sem letras, pontos ou traços)" placeholder="Ex.: 20240117" required>
                 <span class="hint">Registro acadêmico, somente números.</span>
               </div>
               <div class="field">
